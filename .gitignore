@@ -226,3 +226,6 @@ __marimo__/
 *.key
 /data/raw/
 /data/private/
+
+# Historical input and generated analysis CSVs (local only)
+/*.csv
