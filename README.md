@@ -15,7 +15,7 @@ My part of the project was data preparation, exploratory data analysis and the M
 ## Files
 
 - [Stock.ipynb](Stock.ipynb) — our original group notebook.
-- [Group report](Quantitative%20Portfolio%20Optimization%20Report.pdf) — graphs, results and discussion.
+- [Group report (PDF)](Quantitative%20Portfolio%20Optimization%20Report.pdf?raw=true) — download the original report with graphs, results and discussion.
 
 ## Running the notebook
 
